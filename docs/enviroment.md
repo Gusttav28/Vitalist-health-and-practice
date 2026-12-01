@@ -1,0 +1,1 @@
+# (Mac for Python/SQL/generator; Windows desktop Excel for Power Query and Power BI)
